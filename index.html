@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Multi-Web — one place for useful tools</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="#">Multi<span>Web</span></a>
+      <nav>
+        <a href="#web-tools">Web Tools</a>
+        <a href="#automotive">Automotive</a>
+        <a href="#ai-tools">AI Tools</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Three toolkits. One page.</h1>
+      <p>Web utilities, an automotive hub, and AI tools — without the tab chaos.</p>
+    </section>
+
+    <section id="web-tools" class="tool-grid">
+      <article class="card">
+        <h2>Unit Converter</h2>
+        <p>Convert length, weight and temperature instantly.</p>
+        <div class="converter">
+          <input id="value" type="number" value="1" aria-label="Value" />
+          <select id="unit" aria-label="Unit">
+            <option value="km-mi">km → mi</option>
+            <option value="kg-lb">kg → lb</option>
+            <option value="c-f">°C → °F</option>
+          </select>
+          <output id="result">1.00</output>
+        </div>
+      </article>
+
+      <article class="card muted">
+        <h2>Automotive Hub</h2>
+        <p>Fuel cost and service tracking. <em>Coming next.</em></p>
+      </article>
+
+      <article class="card muted">
+        <h2>AI Tools</h2>
+        <p>Small AI-assisted helpers. <em>Coming next.</em></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      Built by Harsh Mishra · BIT Mesra
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
